@@ -76,7 +76,7 @@ const HomePage = async ({ params }: HomePageProps) => {
         </div>
         {/* The threads are drawn mid-box: a shorter box on mobile lifts them into the first screen,
                 the translate a bit more (its empty top then overlaps the icons: no pointer events). */}
-        <div className='pointer-events-none relative h-[40vh] w-full max-sm:-translate-y-10 sm:h-[50vh]'>
+        <div className='pointer-events-none relative h-[40vh] w-full overflow-x-clip max-sm:-translate-y-14 sm:h-[50vh]'>
           <HeroThreads />
         </div>
       </section>
