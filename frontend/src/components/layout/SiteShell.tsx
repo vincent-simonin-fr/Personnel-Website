@@ -35,10 +35,14 @@ const SiteShell = ({ locale, dictionary, children }: SiteShellProps) => (
       <Providers>
         {/* Header and footer sit beside <main>, not in it: they are the page's banner and
             contentinfo landmarks, and screen readers jump to <main> for the content. */}
-        <div className='flex min-h-screen w-screen flex-col items-center justify-center'>
+        {/* min-h-dvh + flex-1 main: a page shorter than the screen (contact) fills it, footer
+            included, without scrolling. dvh follows the mobile browser bars, 100vh doesn't. */}
+        <div className='flex min-h-dvh w-screen flex-col items-center justify-center'>
           <LocaleContextProvider dictionary={dictionary}>
             <Header />
-            <main className='flex w-full flex-col items-center'>{children}</main>
+            <main className='flex w-full flex-1 flex-col items-center'>
+              {children}
+            </main>
             <Footer />
           </LocaleContextProvider>
           <ToastContainer

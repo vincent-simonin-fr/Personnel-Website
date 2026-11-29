@@ -4,14 +4,12 @@ import { buttonVariants, cn } from '@heroui/styles'
 import type { CSSProperties } from 'react'
 import { getDictionary } from 'i18n/getDictionary'
 import FadeInWhenVisible from 'components/ui/animations/FadeInWhenVisible'
-import KeyframeCssOnView from 'components/ui/animations/KeyframeCssOnView'
 import SocialMedia from 'components/layout/SocialMedia'
 import HandSvg from 'components/ui/svg/HandSvg'
 import HeroThreads from 'components/home/HeroThreads'
 import MethodSection from 'components/home/MethodSection'
 import ProjectCard from 'components/projects/ProjectCard'
-import ContactBackdrop from 'components/contact/ContactBackdrop'
-import ContactCta from 'components/contact/ContactCta'
+import ContactSection from 'components/contact/ContactSection'
 
 // HeroUI v3 Button can't render as a link: style a Next Link with the button classes.
 const primaryLinkButton = cn(
@@ -175,25 +173,15 @@ const HomePage = async ({ params }: HomePageProps) => {
         </section>
       </div>
 
-      {/* Contact Section */}
       {/* -mt-4: with the card centered on screen, the career's last line still ends 4px
               above the screen (max -mt-5, the same at any height: all in vh). */}
-      <KeyframeCssOnView cssClass='showAndHideOnView -mt-4 px-4 md:px-16'>
-        <div className='relative h-[calc(100vh-136px)] w-full'>
-          <ContactBackdrop />
-        </div>
-        {/* Call to action only: the form lives on /contact (single source). */}
-        {/* Pointer events reach the backdrop (cursor ball), except on the card. */}
-        <div className='pointer-events-none absolute inset-0 flex items-center justify-center px-4 md:justify-end md:pr-32'>
-          <ContactCta
-            className='pointer-events-auto md:w-1/2'
-            title={dictionary.contactForm.title}
-            text={dictionary.homePage.contactCta.text}
-            button={dictionary.homePage.contactCta.button}
-            href={`/${locale}/contact`}
-          />
-        </div>
-      </KeyframeCssOnView>
+      <ContactSection
+        className='-mt-4'
+        title={dictionary.contactForm.title}
+        text={dictionary.homePage.contactCta.text}
+        button={dictionary.homePage.contactCta.button}
+        href={`/${locale}/contact`}
+      />
     </div>
   )
 }

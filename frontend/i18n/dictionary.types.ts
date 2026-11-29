@@ -1,4 +1,4 @@
-import type { OtherProject, Phase, Project } from 'components/projects/project.types'
+import type { Phase, Project } from 'components/projects/project.types'
 
 export type MenuItem = {
   label: string
@@ -50,8 +50,6 @@ export type Dictionary = {
     /** Prefix of the screen-reader sentence listing the covered phases. */
     phasesLabel: string
     items: Project[]
-    othersTitle: string
-    others: OtherProject[]
   }
   /** Screen-reader names of icon-only controls and landmarks (never shown). */
   a11y: {
@@ -95,5 +93,7 @@ export type Dictionary = {
     rateLimitMessage: string
     /** Followed by the e-mail address, after errorMessage / rateLimitMessage. */
     errorFallback: string
+    /** Under the form, before the direct e-mail and LinkedIn links. */
+    otherChannels: string
   }
 }

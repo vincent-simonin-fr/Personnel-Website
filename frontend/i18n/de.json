@@ -150,6 +150,7 @@
     "successMessage": "Ihre Nachricht wurde erfolgreich gesendet",
     "errorMessage": "Ihre Nachricht konnte nicht gesendet werden.",
     "errorFallback": "Sie können mir auch direkt schreiben:",
+    "otherChannels": "Oder direkt:",
     "rateLimitMessage": "Von diesem Browser wurde gerade eine Nachricht gesendet: Bitte versuchen Sie es in einer Minute erneut."
   },
   "projects": {
@@ -238,30 +239,6 @@
         "phases": ["design", "build", "maintain"],
         "stack": [".NET", "PostgreSQL", "Oracle", "Bootstrap"],
         "illustration": "interface"
-      }
-    ],
-    "othersTitle": "Weitere Projekte",
-    "others": [
-      {
-        "client": "APRR",
-        "period": "2022 – 2024",
-        "title": "Blockchain-Studie",
-        "description": "Machbarkeitsstudie für eine private Blockchain, um die Anforderungen an die Zertifizierung von Kassensoftware zu erfüllen.",
-        "stack": ["Hyperledger Fabric", "Kubernetes"]
-      },
-      {
-        "client": "APRR",
-        "period": "2022 – 2024",
-        "title": "Immobilienverwaltung",
-        "description": "Neue Funktionen für eine Anwendung zur Verwaltung des Immobilienbestands.",
-        "stack": ["Java / Spring Boot", "Angular", "PostgreSQL"]
-      },
-      {
-        "client": "INRAE",
-        "period": "2021",
-        "title": "Schulkantinen-Menüs",
-        "description": "Desktop-Anwendung zur Erfassung und Verarbeitung von Schulkantinen-Menüs für eine Studie zur ernährungsphysiologischen und ökologischen Qualität der Schulverpflegung in Frankreich.",
-        "stack": ["Python", "SQL", "Tkinter"]
       }
     ]
   },

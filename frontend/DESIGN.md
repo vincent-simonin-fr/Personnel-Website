@@ -32,9 +32,9 @@ Titres (`h1`, `h2`, `h3`) en **`text-primary-50`**, le ton le plus contrasté : 
 ## Layout
 
 - Colonne de contenu : `w-[84vw]`, centrée.
-- Header : 48 px (`h-12`, collant), barre visible de 36 px (`h-9`). Écran d'ouverture et pages : `min-h-[calc(100vh-3rem)]` (hauteur moins le header).
+- Header : 48 px (`h-12`, collant), barre visible de 36 px (`h-9`). Écran d'ouverture et pages : `min-h-[calc(100vh-3rem)]` (hauteur moins le header). Page contact : tient dans un écran, pied de page compris (`<main>` en `flex-1` dans un `min-h-dvh`), donc pas de défilement ni de bouton « retour en haut ».
 - Espacements : `gap-4` (éléments liés), `gap-8` (blocs), `gap-16` (sections d'une page), `gap-28` (sections de l'accueil).
-- Accueil : récit concret (accroche, références, méthode en 5 phases avec preuves, projets phares, parcours, contact). Méthode resserrée pour que les projets arrivent plus tôt : étapes `py-8 md:py-[6vh]` (assez pour que la frise s'allume une phase à la fois), numéros décoratifs `text-5xl md:text-6xl`. Page Projets : une scène plein écran par projet (voir « Fiche projet »), terminée par la carte de contact (`ContactCta`, aussi en fin d'accueil).
+- Accueil : récit concret (accroche, références, méthode en 5 phases avec preuves, projets phares, parcours, contact). Méthode resserrée pour que les projets arrivent plus tôt : étapes `py-8 md:py-[6vh]` (assez pour que la frise s'allume une phase à la fois), numéros décoratifs `text-5xl md:text-6xl`. Page Projets : une scène plein écran par projet (voir « Fiche projet »), terminée comme l'accueil par `ContactSection` (carte de contact sur les MetaBalls, transition `showAndHideOnView`), le même composant pour les deux pages.
 - Points de rupture : ceux de Tailwind ; le header passe en mode mobile sous 640 px : menu, puis le nom juste à côté en `text-base`, langue et thème à droite, pour que le visiteur venu d'un CV ou de LinkedIn voie le nom dès le premier écran.
 
 ## Components
@@ -49,7 +49,7 @@ Titres (`h1`, `h2`, `h3`) en **`text-primary-50`**, le ton le plus contrasté : 
 
 - Les animations sont **décoratives** : `aria-hidden`, montées seulement près de l'écran (`OnScreen`), sans décalage de mise en page (conteneur de même taille).
 - Respecter `prefers-reduced-motion`.
-- Apparitions (`FadeInWhenVisible`) : zoom avec léger rebond `cubic-bezier(0.34, 1.56, 0.64, 1)`, signature du site (choix du propriétaire, 2026-11-22) ; joué en CSS au chargement, sans attendre le JavaScript, et contenu visible sans JS. Ailleurs : ralenti progressif (`ease-out`). Élément non cliquable : pas de soulèvement ni de bordure colorée au survol (ce sont des signaux de lien) ; une lumière qui s'intensifie est permise (halo des cartes « autres réalisations », qui montent aussi en cascade au défilement, `projects/projects.css`).
+- Apparitions (`FadeInWhenVisible`) : zoom avec léger rebond `cubic-bezier(0.34, 1.56, 0.64, 1)`, signature du site (choix du propriétaire, 2026-11-22) ; joué en CSS au chargement, sans attendre le JavaScript, et contenu visible sans JS. Ailleurs : ralenti progressif (`ease-out`). Élément non cliquable : pas de soulèvement ni de bordure colorée au survol (ce sont des signaux de lien) ; une lumière qui s'intensifie est permise.
 - Entrées de contenu : `FadeInOnAppear` / `FadeInWhenVisible` (CSS pur), pas d'animation maison ni de bibliothèque JS d'animation.
 - Profondeur au défilement : attributs `data-scene` (la scène) et `data-parallax` / `data-parallax-fade` (ses plans), distance réglée par `[--parallax:…]` (positive = le plan traîne, négative = il devance). CSS pur (`animation-timeline: view()`), statique sans support ou en mouvement réduit.
 
