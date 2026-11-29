@@ -31,11 +31,3 @@ export type Project = {
   stack: string[]
   illustration: Illustration
 }
-
-export type OtherProject = {
-  client: string
-  period: string
-  title: string
-  description: string
-  stack: string[]
-}

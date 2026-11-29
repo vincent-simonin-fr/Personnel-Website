@@ -59,7 +59,7 @@ const ContactForm = ({}: ContactFormProps) => {
   const [userInput, setUserInput] = useState<UserInput>(emptyInput)
   const { dictionary } = useLocaleContext()
   const [isDisabled, setIsDisabled] = useState<boolean>(false)
-  const { contactForm } = dictionary
+  const { contactForm, a11y } = dictionary
 
   // v3 TextField hands the new value (not an event) to onChange.
   const setField = (name: keyof UserInput) => (value: string) =>
@@ -225,6 +225,22 @@ const ContactForm = ({}: ContactFormProps) => {
           </Button>
         </div>
       </Form>
+      {/* Another way in, for who would rather write from their own mailbox or LinkedIn. */}
+      <p className='mt-6 w-full border-t border-primary-800 pt-4 text-sm text-primary-300'>
+        {contactForm.otherChannels}{' '}
+        <a className='text-brand hover:underline' href={siteConfig.links.email}>
+          {contactForm.emailLabel}
+        </a>
+        {' · '}
+        <a
+          className='text-brand hover:underline'
+          href={siteConfig.links.linkedin}
+          target='_blank'
+          rel='noopener noreferrer'
+          aria-label={a11y.linkedin}>
+          LinkedIn
+        </a>
+      </p>
     </div>
   )
 }
