@@ -18,6 +18,15 @@ const nextConfig: NextConfig = {
     // app/global-not-found.tsx: the root layout lives in [locale], see that file.
     globalNotFound: true,
   },
+  // Keep the dev branch's site (Vercel preview) out of search results. A header, not a
+  // robots.txt Disallow: crawlers must still fetch the page to see the noindex. Here
+  // rather than in proxy.ts, which skips files (robots.txt, sitemap.xml, OG images).
+  async headers() {
+    if (process.env.VERCEL_ENV !== 'preview') return []
+    return [
+      { source: '/:path*', headers: [{ key: 'X-Robots-Tag', value: 'noindex' }] },
+    ]
+  },
 }
 
 // https://nextjs.org/docs/app/guides/package-bundling
