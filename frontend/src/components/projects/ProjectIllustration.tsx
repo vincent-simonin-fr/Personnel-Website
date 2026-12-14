@@ -112,11 +112,7 @@ const drawing = (kind: Illustration): ReactElement => {
             fill='currentColor'
             fillOpacity={0.25}
           />
-          <path
-            d='M215 40v220'
-            strokeDasharray='4 6'
-            className='stroke-accent'
-          />
+          <path d='M215 40v220' strokeDasharray='4 6' className='stroke-accent' />
           <circle cx='215' cy='40' r='5' className='fill-accent' />
         </g>
       )
@@ -205,11 +201,7 @@ const drawing = (kind: Illustration): ReactElement => {
             points='200,180 330,120 200,60 70,120'
             className='fill-accent/15 stroke-accent'
           />
-          <path
-            d='M200 124v106'
-            strokeDasharray='3 5'
-            className='stroke-accent'
-          />
+          <path d='M200 124v106' strokeDasharray='3 5' className='stroke-accent' />
           <circle cx='200' cy='120' r='4' className='fill-accent' />
           <circle cx='250' cy='120' r='3' className='fill-accent/60' />
           <circle cx='150' cy='120' r='3' className='fill-accent/60' />
@@ -247,11 +239,7 @@ const drawing = (kind: Illustration): ReactElement => {
             className='fill-accent/15 stroke-accent'
           />
           <circle cx='80' cy='89' r='6' className='stroke-accent' />
-          <path
-            d='M84 93l5 5'
-            strokeLinecap='round'
-            className='stroke-accent'
-          />
+          <path d='M84 93l5 5' strokeLinecap='round' className='stroke-accent' />
           {[126, 150, 174, 198].map((y, i) => (
             <g key={y}>
               <rect

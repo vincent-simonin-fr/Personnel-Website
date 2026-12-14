@@ -11,4 +11,4 @@ Personal site of Vincent Simonin ([vincentsimonin.fr](https://vincentsimonin.fr)
 
 ## License
 
-The code is under the [MIT License](LICENSE), except the components adapted from [React Bits](https://reactbits.dev) (`Threads.tsx`, `MetaBalls.tsx`), which keep their own license (MIT + Commons Clause, in their header). The site's content (texts, logo, name) is not licensed.
+The code is under the [MIT License](LICENSE), except the components adapted from [React Bits](https://reactbits.dev) (`Threads.tsx`, `MetaBalls.tsx`), which keep their own license (MIT + Commons Clause, in their header). The site's content (texts, logo) is © Vincent Simonin, all rights reserved.

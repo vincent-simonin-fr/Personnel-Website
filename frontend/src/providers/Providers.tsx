@@ -5,8 +5,11 @@ import { ThemeProvider as NextThemesProvider } from 'next-themes'
 
 import { useRouter } from 'next/navigation'
 
-// Only if using TypeScript
-declare module '@react-types/shared' {
+// Types `routerOptions` on HeroUI links with Next's push options. Augment
+// react-aria-components (whose RouterProvider HeroUI re-exports), not
+// '@react-types/shared': npm can install several copies of it and the augmentation
+// would land on one the components don't use.
+declare module 'react-aria-components' {
   interface RouterConfig {
     routerOptions: NonNullable<Parameters<ReturnType<typeof useRouter>['push']>[1]>
   }

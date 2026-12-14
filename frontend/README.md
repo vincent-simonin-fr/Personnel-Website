@@ -6,7 +6,7 @@ This is the frontend of the Yuno IT project: a Next.js application (App Router, 
 
 ## Prerequisites
 
-- Node.js 24 (the version used by the CI)
+- Node.js 26 (`.nvmrc`: `nvm use`; also used by the CI and, through `engines`, by Vercel)
 - npm 10 or higher
 
 The contact form needs the `NEXT_PUBLIC_EMAILJS_*` variables in `.env.local`.
