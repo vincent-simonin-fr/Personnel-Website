@@ -23,19 +23,14 @@
       "groupName": "HeroUI"
     },
     {
-      "description": "Held back on purpose, see 'Dépendances bloquées' in frontend/TODO.md: eslint-plugin-react supports ESLint <= 9.",
-      "matchPackageNames": ["eslint"],
-      "allowedVersions": "<10"
-    },
-    {
       "description": "Held back on purpose, see frontend/TODO.md: typescript-eslint requires TypeScript < 6.1.",
       "matchPackageNames": ["typescript"],
       "allowedVersions": "<6.1"
     },
     {
-      "description": "Held back on purpose, see frontend/TODO.md: types follow the Node version in use (24), 25.x at most.",
+      "description": "Types follow the Node major in use (frontend/.nvmrc, engines): bump this with it.",
       "matchPackageNames": ["@types/node"],
-      "allowedVersions": "<26"
+      "allowedVersions": "<27"
     },
     {
       "description": "Held back on purpose, see frontend/TODO.md: @vercel/otel 2.3 requires OpenTelemetry < 0.300.",
