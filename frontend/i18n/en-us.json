@@ -127,6 +127,23 @@
     "email": "Send me an email",
     "notifications": "Notifications (Alt+T)"
   },
+  "card": {
+    "title": "Business card",
+    "description": "Digital business card of Vincent Simonin, full stack engineer in Dijon, France: save the contact, email, LinkedIn and GitHub in one tap.",
+    "jobTitle": "Full stack software engineer",
+    "pitch": "I design and build your custom applications.",
+    "country": "France",
+    "saveContact": "Save contact",
+    "email": "Email",
+    "call": "Call",
+    "projects": "See my projects",
+    "share": "Share this card",
+    "shareTitle": "Vincent Simonin, full stack engineer",
+    "linkCopied": "Card link copied.",
+    "qrCaption": "Scan to open this card",
+    "qrCaptionDesktop": "Open this card on your phone: scan this code.",
+    "qrLabel": "QR code to the business card, vincentsimonin.fr/card"
+  },
   "notFound": {
     "tagline": "Error 404: page not found.",
     "buttonLabel": "Return to Home",

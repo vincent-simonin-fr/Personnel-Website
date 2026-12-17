@@ -127,6 +127,23 @@
     "email": "Schreiben Sie mir eine E-Mail",
     "notifications": "Benachrichtigungen (Alt+T)"
   },
+  "card": {
+    "title": "Visitenkarte",
+    "description": "Digitale Visitenkarte von Vincent Simonin, Full-Stack-Ingenieur in Dijon: Kontakt speichern, E-Mail, LinkedIn und GitHub mit einem Fingertipp.",
+    "jobTitle": "Full-Stack-Softwareingenieur",
+    "pitch": "Ich konzipiere und realisiere Ihre maßgeschneiderten Anwendungen.",
+    "country": "Frankreich",
+    "saveContact": "Kontakt speichern",
+    "email": "E-Mail",
+    "call": "Anrufen",
+    "projects": "Meine Projekte",
+    "share": "Karte teilen",
+    "shareTitle": "Vincent Simonin, Full-Stack-Ingenieur",
+    "linkCopied": "Link zur Karte kopiert.",
+    "qrCaption": "Scannen, um diese Karte zu öffnen",
+    "qrCaptionDesktop": "Öffnen Sie diese Karte auf Ihrem Smartphone: Scannen Sie diesen Code.",
+    "qrLabel": "QR-Code zur Visitenkarte, vincentsimonin.fr/card"
+  },
   "notFound": {
     "tagline": "Fehler 404: Seite nicht gefunden.",
     "buttonLabel": "Zurück zur Startseite",

@@ -127,6 +127,23 @@
     "email": "M'envoyer un e-mail",
     "notifications": "Notifications (Alt+T)"
   },
+  "card": {
+    "title": "Carte de visite",
+    "description": "Carte de visite numérique de Vincent Simonin, ingénieur full stack à Dijon : enregistrer le contact, e-mail, LinkedIn et GitHub en un geste.",
+    "jobTitle": "Ingénieur logiciel full stack",
+    "pitch": "Je conçois et réalise vos applications sur mesure.",
+    "country": "France",
+    "saveContact": "Enregistrer le contact",
+    "email": "E-mail",
+    "call": "Appeler",
+    "projects": "Voir mes projets",
+    "share": "Partager la carte",
+    "shareTitle": "Vincent Simonin, ingénieur full stack",
+    "linkCopied": "Lien de la carte copié.",
+    "qrCaption": "Scannez pour ouvrir cette carte",
+    "qrCaptionDesktop": "Ouvrez cette carte sur votre téléphone : scannez ce code.",
+    "qrLabel": "QR code vers la carte de visite, vincentsimonin.fr/card"
+  },
   "notFound": {
     "tagline": "Erreur 404 : page introuvable.",
     "buttonLabel": "Retour à l'Accueil",
