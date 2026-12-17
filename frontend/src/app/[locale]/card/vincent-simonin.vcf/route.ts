@@ -1,5 +1,3 @@
-import { readFile } from 'node:fs/promises'
-import { join } from 'node:path'
 import { getDictionary } from 'i18n/getDictionary'
 import { locales } from 'i18n/locales'
 import { siteConfig } from 'site/siteConfig'
@@ -47,10 +45,6 @@ export async function GET(_request: Request, { params }: Props) {
   const { card, homePage } = await getDictionary(locale)
   const [firstName, ...lastNames] = siteConfig.name.split(' ')
   const email = siteConfig.links.email.replace('mailto:', '')
-  // The brand monogram as the contact's picture (the build runs in frontend/).
-  const photo = (
-    await readFile(join(process.cwd(), 'public/favicons/android-chrome-192x192.png'))
-  ).toString('base64')
 
   // vCard 3.0, not 4.0: the version iOS Contacts and Android (Google Contacts) both import
   // without loss. itemN.X-ABLabel names the URLs on iOS; Android shows them unnamed.
@@ -71,7 +65,8 @@ export async function GET(_request: Request, { params }: Props) {
     `item2.URL:${siteConfig.links.github}`,
     'item2.X-ABLabel:GitHub',
     `NOTE:${escape(homePage.description)}`,
-    `PHOTO;ENCODING=b;TYPE=PNG:${photo}`,
+    // No PHOTO: iOS tints the whole contact sheet with it, and the fuchsia monogram made a
+    // loud background. Without one, phones show their neutral initials avatar.
     'END:VCARD',
   ]
 
