@@ -68,6 +68,33 @@ export type Dictionary = {
     /** Toast region; Alt+T is react-toastify's shortcut to reach it. */
     notifications: string
   }
+  /** Digital business card (/card), opened from a QR code or an NFC tag. */
+  card: {
+    /** <title> of the page (noindex: the card repeats the home page). */
+    title: string
+    description: string
+    /** Under the name, and the vCard's TITLE. */
+    jobTitle: string
+    pitch: string
+    /** The vCard's country (ADR); the city is siteConfig.city. */
+    country: string
+    /** Button that downloads the vCard (iOS and Android open "Add contact"). */
+    saveContact: string
+    email: string
+    call: string
+    projects: string
+    share: string
+    /** Title of the system share sheet. */
+    shareTitle: string
+    /** Toast when the browser can't share and the link is copied instead. */
+    linkCopied: string
+    /** Under the QR code, on a phone. */
+    qrCaption: string
+    /** Under the QR code from md (computer, tablet): invites to open the card on a phone. */
+    qrCaptionDesktop: string
+    /** Accessible name of the QR code image. */
+    qrLabel: string
+  }
   notFound: {
     /** The page's h1, for screen readers only (the scene shows the 404). */
     tagline: string
